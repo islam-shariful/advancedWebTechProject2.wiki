@@ -1,0 +1,28 @@
+### TODO after cloning
+* Rename `.env.example` file to `.env`
+* `composer install` or `composer install --ignore-platform-reqs`
+* `php artisan key:generate`
+
+### To Run
+* `php artisan serve`
+
+
+***
+
+### Issues
+**Artisan migrate could not find driver || [Illuminate\Database\QueryException] could not find driver (SQL: select * from information_schema.tables where table_schema = homestead and table_name = migrations) [PDOException] could not find driver**
+### Solution
+* Open `php.ini`
+* Search `pdo_mysql`, remove the semicolon from the beginning and save
+* Restart the server
+
+***
+
+### To find `php.ini`
+**In Xampp**
+* Click `Config` of `Apache`
+* Select `PHP(php.ini)`
+
+**Manual PHP**
+* Go to `C:\Program Files\php`
+* Select `php.ini`
