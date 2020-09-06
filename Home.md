@@ -9,11 +9,18 @@
 
 ***
 
-### Issues
+### Issue[1]
 **Artisan migrate could not find driver || [Illuminate\Database\QueryException] could not find driver (SQL: select * from information_schema.tables where table_schema = homestead and table_name = migrations) [PDOException] could not find driver**
 ### Solution
 * Open `php.ini`
 * Search `pdo_mysql`, remove the semicolon from the beginning and save
+* Restart the server
+
+### Issue[2]
+**Unable to guess the MIME type as no guessers are available (have you enabled the php_fileinfo extension?)**
+### Solution
+* Open `php.ini`
+* Search `extension=php_fileinfo.dll` or only `fileinfo`, remove the semicolon from the beginning and save
 * Restart the server
 
 ***
