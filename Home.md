@@ -23,7 +23,7 @@
 * Search `extension=php_fileinfo.dll` or only `fileinfo`, remove the semicolon from the beginning and save
 * Restart the server
 
-### Issue[2]
+### Issue[3]
 **Illuminate\Broadcasting\BroadcastException: Failed to connect to Pusher. in file**
 ### Solution
 * [Click Here For Solutions](https://github.com/laravel/framework/issues/16478)
