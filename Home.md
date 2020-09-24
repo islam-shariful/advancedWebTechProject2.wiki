@@ -28,6 +28,11 @@
 ### Solution
 * [Click Here For Solutions](https://github.com/laravel/framework/issues/16478)
 
+### Issue[4]
+**cURL error 60: SSL certificate in Laravel 5.4**
+### Solution
+* [Click Here For Solutions](https://stackoverflow.com/questions/42094842/curl-error-60-ssl-certificate-in-laravel-5-4)
+
 ***
 ***
 ***
